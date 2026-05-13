@@ -1,0 +1,98 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f6f7ff;
+  display: flex;
+  justify-content: center;
+}
+
+.app {
+  width: 100%;
+  max-width: 520px;
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 28px;
+}
+
+.question {
+  font-size: 40px;
+  margin: 30px 0;
+  min-height: 80px;
+}
+
+/* =======================
+   ОТВЕТЫ
+======================= */
+.answers {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.answers button {
+  font-size: 26px;
+  padding: 18px;
+  border: none;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+/* =======================
+   ТИПЫ ЗАДАНИЙ (СИНИЕ)
+======================= */
+.modes {
+  display: grid;
+  gap: 10px;
+}
+
+.modes button {
+  font-size: 18px;
+  padding: 14px;
+  border: none;
+  border-radius: 14px;
+  background: #5b7cff;
+  color: white;
+  transition: 0.2s;
+}
+
+.modes button.active {
+  background: #1f3fff;
+  transform: scale(1.03);
+}
+
+/* =======================
+   РАЗДЕЛИТЕЛЬ (ОТСТУП)
+======================= */
+.divider {
+  height: 28px; /* <-- ВИЗУАЛЬНЫЙ ОТСТУП */
+}
+
+/* =======================
+   УРОВНИ (ОРАНЖЕВЫЕ)
+======================= */
+.levels {
+  display: grid;
+  gap: 10px;
+}
+
+.levels button {
+  font-size: 18px;
+  padding: 14px;
+  border: none;
+  border-radius: 18px;
+  background: #ffb84d;
+  color: #222;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.levels button.active {
+  background: #ff7a00;
+  color: white;
+  transform: scale(1.05);
+}
